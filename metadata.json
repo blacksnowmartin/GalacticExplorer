@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Galactic Explorer",
+  "description": "Offline-first dual-pane Material Design 3 file manager for local storage, archives, and LAN transfers.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
